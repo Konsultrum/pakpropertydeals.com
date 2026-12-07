@@ -1,0 +1,141 @@
+﻿body{
+padding:0px;
+margin:0px;
+background:#272727;
+}
+
+
+table {border-collapse:collapse; border:0px;}
+
+/*
+table, td {
+		width:100%;
+		height:100%;
+		border:0px;
+	}
+*/
+td { vertical-align:top; padding:0px;}
+
+.padding5px { vertical-align:top; padding:5px;}
+
+a:hover{text-decoration:none;}
+
+img { border:0px;}
+
+.m_text, table, li, 
+	{
+		font-family:Tahoma;
+		font-size:11px;
+		line-height:12px;
+		color:#3A3939;
+	}
+
+.h_text { color:#FFFFFF}
+.h2_text { color:#ECECEC}
+	
+.l_text { color:#414141}
+
+.r_text { color:#FFFEFE}
+
+.r2_text { color:#E1E1E1}
+	
+.c_text { color:#8A8A8A; font-size:10px}
+.c_text strong { color:#AFAFAF}
+.c_text a { color:#AFAFAF}
+
+.c2_text { color:#272727; font-size:10px; line-height:15px}
+.c2_text a{ color:#4A3F22; font-family:Arial; font-size:9px}
+
+.c3_text { color:#E4E4E4; font-size:10px; line-height:15px}
+
+.no_class, .no_class 
+	{
+		width:auto;
+		height:auto;
+		margin:0px;
+		padding:0px;
+		border:0px;
+	}
+	
+.line { background:#DADADA; width:176px; height:2px}
+
+.tab { color:#FFFFFF; border-collapse:separate}
+
+.input {width:147px; height:16px; padding-left:5px; color:#767676; font-size:10px}
+.input2 {width:61px; height:16px; padding-left:5px; color:#767676; font-size:10px}
+
+
+ul {margin:0; padding:0; list-style:none}
+li  {background:url(images/a5.gif) no-repeat; background-position:0 8px; margin:0px; padding:0px 0px 0px 11px}
+li a  {font-family:Tahoma; font-size:11px; line-height:17px; color:#E1E1E1}
+
+.ul4 li  {background:url(images/a6.gif) no-repeat; background-position:0 8px; margin:0px; padding:0px 0px 0px 11px}
+.ul4 li a  {font-family:Tahoma; font-size:11px; line-height:17px; color:#4C4C4C}
+
+.ul5 li  {background:url(images/a4.gif) no-repeat; background-position:0 8px; margin:0px; padding:0px 0px 0px 11px}
+.ul5 li a  {font-family:Tahoma; font-size:13px; line-height:17px; color:#272727}
+
+.ul2 li  {background:url(images/bg-li.gif) no-repeat; background-position:0 4px; margin:0px; padding:0px 0px 0px 27px}
+.ul2 li a  {font-family:Tahoma; font-size:12px; line-height:22px; color:#FFFFFF; text-decoration:none; font-weight:bold}
+.ul2 li a:hover { color:#EABD1D}
+
+.ul3 li  {background:url(images/a1.gif) no-repeat; background-position:0 7px; margin:0px; padding:0px 0px 0px 10px}
+.ul3 li a  {font-family:Tahoma; font-size:12px; line-height:16px; color:#AEAEAE; text-decoration:none; font-weight:normal}
+.ul3 li a:hover { color:#EABD1D}
+
+.selectstyle
+{
+		font-family:Tahoma;
+		font-size:11px;
+		line-height:12px;
+		color:#3A3939;
+		border:thin 1px;
+}
+INPUT.buttono
+{
+	background-image: url(images/1-b2.gif);
+	border: #333333 1px solid;
+	height: 20px;
+	font-size: 10px;
+	color: #ffffff;
+	padding: 0px;
+}
+
+.buttono
+{
+	background-image: url(images/1-b2.gif);
+	border: #333333 1px solid;
+	height: 16px;
+	font-size: 10px;
+}
+
+
+
+.links
+{
+	font-family: Arial;
+	font-size: 11px;
+	color: #333333;
+	text-decoration: none;
+}
+.links:hover
+{
+	font-family: Arial;
+	font-size: 11px;
+	color: #333333;
+	text-decoration: underline;
+}
+
+.error {
+	FONT-SIZE: 11px; COLOR: #a50000; FONT-FAMILY: Tahoma
+}
+
+TD.header {
+	PADDING-LEFT: 15px; VERTICAL-ALIGN: middle; HEIGHT: 27px
+}
+TD.subheader {
+	PADDING-LEFT: 15px; VERTICAL-ALIGN: middle; HEIGHT: 27px; BACKGROUND-COLOR: #f2f2f2
+}
+.header {
+	FONT-SIZE: 11px; TEXT-TRANSFORM: uppercase; COLOR: #a50000; FONT-FAMILY: Tahoma
+}

@@ -1,0 +1,245 @@
+.tableborder
+{
+	border-width: 1px;
+	border-color: #ff6600;
+	border-style: dotted;
+}
+.propertyitem
+{
+	border-width: 1px;
+	border-color: #cccccc;
+	padding: 5px;
+}
+
+.cellheaderborder
+{
+	font-family: Arial;
+	font-size: 11px;
+	font-weight: bold;
+	padding-left: 3px;
+	color: #333333;
+	border-width: 1px;
+	border-color: #cccccc;
+	border-style: dotted;
+}
+.cellborder
+{
+	font-family: Arial;
+	font-size: 11px;
+	color: #333333;
+	border-width: 1px;
+	border-color: #cccccc;
+	border-style: dotted;
+}
+.hrRed
+{
+	border-style: solid;
+	border-width: 1px;
+	border-color: Red;
+}
+.headingRed
+{
+	font-weight: bold;
+	font-family: Arial;
+	font-size: 16px;
+	color: Red;
+}
+.hrBlue
+{
+	border-style: solid;
+	border-width: 1px;
+	border-color: Blue;
+}
+.headingBlue
+{
+	font-weight: bold;
+	font-family: Arial;
+	font-size: 16px;
+	color:Blue;
+}
+.h_01
+{
+	height: 39px;
+	background-image: url(images/h_01.jpg);
+	background-repeat: repeat-x;
+	padding-left: 10px;
+}
+.h_02
+{
+	height: 119px;
+	background-image: url(images/h_02.jpg);
+	background-repeat: repeat-x;
+}
+.h_03
+{
+	height: 91px;
+	background-image: url(images/h_03.jpg);
+	background-repeat: repeat-x;
+}
+.menubutton
+{
+	background-image: url(images/btn.png);
+	background-repeat: no-repeat;
+	height: 31px;
+	width: 98px;
+	text-align: center;
+	vertical-align: middle;
+}
+.menubutton:hover
+{
+	background-image: url(images/btnover.png);
+	background-repeat: no-repeat;
+	height: 31px;
+	width: 98px;
+	text-align: center;
+	vertical-align: middle;
+}
+.menulinks
+{
+	color: #666666;
+	font-size: 11px;
+	font-weight: normal;
+	text-decoration: none;
+}
+.menulinks:hover
+{
+	color: Red;
+	font-size: 11px;
+	font-weight: normal;
+	text-decoration: none;
+}
+
+
+
+
+
+
+.scroll
+{
+	SCROLLBAR-FACE-COLOR: #999999;
+	SCROLLBAR-HIGHLIGHT-COLOR: #ffffff;
+	overflow: auto;
+	SCROLLBAR-SHADOW-COLOR: #ffffff;
+	SCROLLBAR-ARROW-COLOR: #ffffff;
+	SCROLLBAR-TRACK-COLOR: #ffffff;
+	SCROLLBAR-DARKSHADOW-COLOR: #ffffff;
+	SCROLLBAR-BASE-COLOR: #ffffff;
+	scrollbar-3d-light-color: #ffffff;
+}
+html, body
+{
+	background-color: #FFFFFF;
+	font-family: Arial;
+	font-size: 11px;
+	color: #333333;
+	margin: 0;
+}
+td
+{
+	font-family: Arial;
+	font-size: 11px;
+	color: #333333;
+}
+b
+{
+	font-weight: bold;
+	font-family: Arial;
+	font-size: 11px;
+	color: #333333;
+}
+
+.links
+{
+	font-family: Arial;
+	font-size: 11px;
+	color: #333333;
+	text-decoration: none;
+}
+.links:hover
+{
+	font-family: Arial;
+	font-size: 11px;
+	color: #333333;
+	text-decoration: underline;
+}
+.linksRed
+{
+	font-family: Arial;
+	font-size: 11px;
+	color: Red;
+	line-height: 18px;
+	text-decoration: none;
+}
+.linksRed:hover
+{
+	font-family: Arial;
+	font-size: 11px;
+	color: Red;
+	line-height: 18px;
+	text-decoration: underline;
+}
+
+
+INPUT.buttono
+{
+	background-image: url(images/buttonbg_orange.png);
+	border: #333333 1px solid;
+	height: 20px;
+	font-size: 10px;
+	color: #ffffff;
+	padding: 0px;
+}
+INPUT.buttonb
+{
+	background-image: url(images/buttonbg.png);
+	border: #333333 1px solid;
+	height: 20px;
+	font-size: 10px;
+	color: #ffffff;
+	padding: 0px;
+}
+INPUT.buttons
+{
+	border: #333333 1px thin;
+	height: 20px;
+	font-size: 10px;
+	color: #666666;
+	padding: 0px;
+}
+INPUT.textboxes
+{
+	font-size: 8pt;
+	color: #333333;
+	background-color: #CB9D01;
+	border-width: 1px;
+	border-color: #AA7300;
+	border-style: dotted;
+	padding: 2px;
+}
+
+.selectstyle
+{
+	font-size: 11px;
+}
+.linkbutton
+{
+	background-image: url(images/btn1.png);
+	width: 160px;
+	height: 21px;
+	font-size: 10px;
+	color: #666666;
+	line-height: 21px;
+	text-align: center;
+	text-decoration: none;
+}
+.linkbutton:hover
+{
+	background-image: url(images/btn1over.png);
+	width: 160px;
+	height: 21px;
+	font-size: 10px;
+	color: #666666;
+	line-height: 21px;
+	text-align: center;
+	text-decoration: none;
+}

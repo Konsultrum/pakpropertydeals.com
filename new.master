@@ -1,0 +1,170 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="new.master.cs" Inherits="new1" %>
+<%@ Register Src="_header.ascx" TagName="_header" TagPrefix="uc2" %>
+<%@ Register Assembly="ComponentArt.Web.UI" Namespace="ComponentArt.Web.UI" TagPrefix="ComponentArt" %>
+<%@ Register Src="_login.ascx" TagName="_login" TagPrefix="uc1" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Pak Property Deals . Com</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server">
+        </asp:ScriptManager>
+        <table align="center" width="1000">
+            <tr>
+                <td style="width: 200px">
+                    <center>
+                        <img alt="logo" src="images/logo.jpg" border="0" />
+                    </center>
+                    <table>
+                        <tr>
+                            <td>
+                                <ul class="ul2" style="margin-top: 10px; margin-left: 38px">
+                                    <li><a href="Default.aspx">Home page</a></li>
+                                    <li><a href="#">Search For</a></li>
+                                </ul>
+                                <ul class="ul3" style="margin-top: 5px; margin-left: 70px">
+                                    <li><a href="Homes.aspx">Houses</a></li>
+                                    <li><a href="Plots.aspx">Plots</a></li>
+                                    <li><a href="Commercial.aspx">Commercials</a></li>
+                                    <li><a href="Rent.aspx">Rental</a></li>
+                                    <li><a href="Sale.aspx">Sale</a></li>
+                                    <li><a href="Wanted.aspx">Wanted</a></li>
+                                    <li><a href="Detail.aspx?id=3">Agents</a></li>
+                                </ul>
+                                <ul class="ul2" style="margin-top: 10px; margin-left: 38px">
+                                    <li><a href="Default.aspx">About Us</a></li>
+                                    <li><a href="Default.aspx">Contact Us</a></li>
+                                    <li><a href="Default.aspx">Feedback</a></li>
+                                    <li><a href="Default.aspx">FAQ's</a></li>
+                                </ul>
+                                <br />
+                            </td>
+                        </tr>
+                    </table>
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server" EnableViewState="False">
+                    </asp:ContentPlaceHolder>
+                </td>
+                <td style="background: #ffffff; width: 600px; padding:2px;"><uc2:_header ID="_header1" runat="server" /><table style="width: 100%">
+                        <tr>
+                            <td style="background-color: #272727; padding: 4px;" align="right" valign="middle">
+                                <uc1:_login ID="_login1" runat="server" EnableViewState="true" />
+                            </td>
+                        </tr>
+                    </table>
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder></td>
+                <td style="width: 200px">
+                    <table width="100%">
+                        <tr>
+                            <td align="center" style="padding-left: 5px; background-image: url(images/featured.jpg);
+                                background-position: bottom right; background-repeat: no-repeat; width: 199px;">
+                                <ul class="ul2" style="margin-top: 10px; margin-left: 8px">
+                                    <li style="padding: 0px 0px 0px 0px; line-height: 22px; color: White"><strong>Featured
+                                        Ads</strong></li>
+                                </ul>
+                                <br />
+                                <marquee onmouseover="this.stop()" height="450" onmouseout="this.start()" scrollamount="1"
+                                    scrolldelay="60" direction="up">   
+                    <asp:Repeater ID="Rotator1" runat="server">
+                    
+                    <ItemTemplate >
+                          <table style="width: 170px" cellpadding="3" cellspacing="1" class="no_class tab" align=center>
+                                <tr>
+                                    <td colspan="2">
+                                        <br />
+                                        <img src="propertyimages/<%# DataBinder.Eval(Container.DataItem, "p_image") %>" alt=""
+                                            style="border: none;" width="170" />
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="background: #434343; padding: 3px" colspan="2">
+                                       <strong><%# DataBinder.Eval(Container.DataItem, "p_title") %>
+                                       </strong>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="background: #434343; padding: 3px">
+                                        <strong>City:</strong>
+                                    </td>
+                                    <td style="background: #434343; padding: 3px" align="center">
+                                        <strong>
+                                            <%# DataBinder.Eval(Container.DataItem, "c_title") %>
+                                        </strong>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="background: #434343; padding: 3px">
+                                        <strong>Location</strong><br>
+                                    </td>
+                                    <td style="background: #434343; padding: 3px" align="center">
+                                        <strong>
+                                            <%# DataBinder.Eval(Container.DataItem, "l_title") %>
+                                        </strong>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="background: #434343; padding: 3px">
+                                        <strong>Rooms:</strong>
+                                    </td>
+                                    <td style="background: #434343; padding: 3px" align="center">
+                                        <%# DataBinder.Eval(Container, "DataItem.p_rooms") %>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="background: #434343; padding: 3px">
+                                        <strong>Status:</strong>
+                                    </td>
+                                    <td style="background: #434343; padding: 3px" align="center">
+                                        <strong style="color: #FFCA13"><%# DataBinder.Eval(Container, "DataItem.s_title") %> / <%# DataBinder.Eval(Container, "DataItem.t_title") %></strong>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" style="padding: 3px" class="buttono" align="center">
+                                        <a style="color: #ffffff" href='PropertyDetails.aspx?p_id=<%# DataBinder.Eval(Container, "DataItem.p_id") %>'>
+                                            View Property Details </a>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            </ItemTemplate>
+                    </asp:Repeater>
+                    </marquee>
+                            </td>
+                        </tr>
+                    </table>
+                    <br />
+                    <br />
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server" EnableViewState="False">
+                    </asp:ContentPlaceHolder>
+                </td>
+            </tr>
+            <tr>
+                <td style="background: #272727; height: 100px; width: 200px">
+                </td>
+                <td style="background: #808080; height: 100px; width: 600px">
+                </td>
+                <td style="background: #002C52; height: 100px; width: 200px">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
+                        
+                        <!--
+                        <script type="text/javascript"><!--
+google_ad_client = "pub-2047804720965178";
+/* 468x60, boxed */
+google_ad_slot = "2865776306";
+google_ad_width = 468;
+google_ad_height = 60;
+//
+                        </script>
+
+                        <script type="text/javascript" src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+                        </script>
+-->
